@@ -4,7 +4,7 @@
     {
       "name": "MetaCubeX/meta-rules-dat/abema",
       "repo": "MetaCubeX/meta-rules-dat",
-      "commit": "a21da30d247e3a23b4193191da62e5e444a5dcda",
+      "commit": "5864ccbd4a7eb90c25f6fe6207348b922a9e07eb",
       "file": "geo/geosite/abema.json",
       "sha256": "14b24118ba2b06cd47f0ef0aaaccd96d7b5b340abf0d8a2fbcc640ac16054d19",
       "count": {
@@ -17,7 +17,7 @@
     {
       "name": "MetaCubeX/meta-rules-dat/bahamut",
       "repo": "MetaCubeX/meta-rules-dat",
-      "commit": "a21da30d247e3a23b4193191da62e5e444a5dcda",
+      "commit": "5864ccbd4a7eb90c25f6fe6207348b922a9e07eb",
       "file": "geo/geosite/bahamut.json",
       "sha256": "797dfd9092fb286d499935ec60d8e9738a5ba4eb856b566da6e034b084bb875e",
       "count": {
@@ -30,7 +30,7 @@
     {
       "name": "MetaCubeX/meta-rules-dat/bbc",
       "repo": "MetaCubeX/meta-rules-dat",
-      "commit": "a21da30d247e3a23b4193191da62e5e444a5dcda",
+      "commit": "5864ccbd4a7eb90c25f6fe6207348b922a9e07eb",
       "file": "geo/geosite/bbc.json",
       "sha256": "6d455e708768d4c8d6ba5fb732b9f335cb8f7f66894a98f4f8f18fa87ef0d0c7",
       "count": {
@@ -43,7 +43,7 @@
     {
       "name": "MetaCubeX/meta-rules-dat/bilibili",
       "repo": "MetaCubeX/meta-rules-dat",
-      "commit": "a21da30d247e3a23b4193191da62e5e444a5dcda",
+      "commit": "5864ccbd4a7eb90c25f6fe6207348b922a9e07eb",
       "file": "geo/geosite/bilibili.json",
       "sha256": "ce67ef1592d49d39079d27dc132cb5490658589710e99631bc39786915f35bb3",
       "count": {
@@ -56,7 +56,7 @@
     {
       "name": "MetaCubeX/meta-rules-dat/dazn",
       "repo": "MetaCubeX/meta-rules-dat",
-      "commit": "a21da30d247e3a23b4193191da62e5e444a5dcda",
+      "commit": "5864ccbd4a7eb90c25f6fe6207348b922a9e07eb",
       "file": "geo/geosite/dazn.json",
       "sha256": "ba842cd5960525dde0370c593f5cc471e748a51d7253f28f4a049316022c8732",
       "count": {
@@ -69,7 +69,7 @@
     {
       "name": "MetaCubeX/meta-rules-dat/discoveryplus",
       "repo": "MetaCubeX/meta-rules-dat",
-      "commit": "a21da30d247e3a23b4193191da62e5e444a5dcda",
+      "commit": "5864ccbd4a7eb90c25f6fe6207348b922a9e07eb",
       "file": "geo/geosite/discoveryplus.json",
       "sha256": "7d8b9dcdc5d06b0df625c812cb9d2c3e74931f8e9c2c12714c95336d39b590b2",
       "count": {
@@ -82,9 +82,9 @@
     {
       "name": "MetaCubeX/meta-rules-dat/disney",
       "repo": "MetaCubeX/meta-rules-dat",
-      "commit": "a21da30d247e3a23b4193191da62e5e444a5dcda",
+      "commit": "5864ccbd4a7eb90c25f6fe6207348b922a9e07eb",
       "file": "geo/geosite/disney.json",
-      "sha256": "341b120d5a460759a5c19cb24eecc1c55b481010dd332a5d8beec8573e1a173c",
+      "sha256": "51f581c8f416ef8a195993ed9ecbaf15288baa292d31f6d1eff3da6c088946d9",
       "count": {
         "domain": 6,
         "domain_suffix": 218,
@@ -95,7 +95,7 @@
     {
       "name": "MetaCubeX/meta-rules-dat/espn",
       "repo": "MetaCubeX/meta-rules-dat",
-      "commit": "a21da30d247e3a23b4193191da62e5e444a5dcda",
+      "commit": "5864ccbd4a7eb90c25f6fe6207348b922a9e07eb",
       "file": "geo/geosite/espn.json",
       "sha256": "762435a8d83f84a67fe9306a700fae58118a602213db155224478e145806a1c7",
       "count": {
@@ -108,7 +108,7 @@
     {
       "name": "MetaCubeX/meta-rules-dat/hbo",
       "repo": "MetaCubeX/meta-rules-dat",
-      "commit": "a21da30d247e3a23b4193191da62e5e444a5dcda",
+      "commit": "5864ccbd4a7eb90c25f6fe6207348b922a9e07eb",
       "file": "geo/geosite/hbo.json",
       "sha256": "c82c419db2b5955ecd1340a3c2b3be5ae7c3783215ee454f556599b8f9fe67cc",
       "count": {
@@ -121,7 +121,7 @@
     {
       "name": "MetaCubeX/meta-rules-dat/hulu",
       "repo": "MetaCubeX/meta-rules-dat",
-      "commit": "a21da30d247e3a23b4193191da62e5e444a5dcda",
+      "commit": "5864ccbd4a7eb90c25f6fe6207348b922a9e07eb",
       "file": "geo/geosite/hulu.json",
       "sha256": "5c53c5d8f1e3821748e2ae762eddef21cb9c4cc026e3bea42865b42ec7039e5f",
       "count": {
@@ -134,7 +134,7 @@
     {
       "name": "MetaCubeX/meta-rules-dat/iqiyi",
       "repo": "MetaCubeX/meta-rules-dat",
-      "commit": "a21da30d247e3a23b4193191da62e5e444a5dcda",
+      "commit": "5864ccbd4a7eb90c25f6fe6207348b922a9e07eb",
       "file": "geo/geosite/iqiyi.json",
       "sha256": "e1dba9e433adbb31b74bf8ed2c7f537be5d4198f60382d38f8fedc1a94c6fb58",
       "count": {
@@ -147,7 +147,7 @@
     {
       "name": "MetaCubeX/meta-rules-dat/kktv",
       "repo": "MetaCubeX/meta-rules-dat",
-      "commit": "a21da30d247e3a23b4193191da62e5e444a5dcda",
+      "commit": "5864ccbd4a7eb90c25f6fe6207348b922a9e07eb",
       "file": "geo/geosite/kktv.json",
       "sha256": "99febbacd98af0867bca616595831cf4e36c374e2ac6e7d324dcf5e682b35396",
       "count": {
@@ -160,7 +160,7 @@
     {
       "name": "MetaCubeX/meta-rules-dat/netflix",
       "repo": "MetaCubeX/meta-rules-dat",
-      "commit": "a21da30d247e3a23b4193191da62e5e444a5dcda",
+      "commit": "5864ccbd4a7eb90c25f6fe6207348b922a9e07eb",
       "file": "geo/geosite/netflix.json",
       "sha256": "7ce386fc66f55c1df605f77b39ce837583b1194e8b208a8d063fd007efb85ce6",
       "count": {
@@ -173,7 +173,7 @@
     {
       "name": "MetaCubeX/meta-rules-dat/primevideo",
       "repo": "MetaCubeX/meta-rules-dat",
-      "commit": "a21da30d247e3a23b4193191da62e5e444a5dcda",
+      "commit": "5864ccbd4a7eb90c25f6fe6207348b922a9e07eb",
       "file": "geo/geosite/primevideo.json",
       "sha256": "0d81bdcfa09c6394edf8ef34d1c05a831ab421cc362de81beaca1a468637414c",
       "count": {
@@ -186,7 +186,7 @@
     {
       "name": "MetaCubeX/meta-rules-dat/radiko",
       "repo": "MetaCubeX/meta-rules-dat",
-      "commit": "a21da30d247e3a23b4193191da62e5e444a5dcda",
+      "commit": "5864ccbd4a7eb90c25f6fe6207348b922a9e07eb",
       "file": "geo/geosite/radiko.json",
       "sha256": "905089b326d43c02b44b8912309a3ed36a291d03a2d4888808aeedfb23693c7d",
       "count": {
@@ -199,7 +199,7 @@
     {
       "name": "MetaCubeX/meta-rules-dat/spotify",
       "repo": "MetaCubeX/meta-rules-dat",
-      "commit": "a21da30d247e3a23b4193191da62e5e444a5dcda",
+      "commit": "5864ccbd4a7eb90c25f6fe6207348b922a9e07eb",
       "file": "geo/geosite/spotify.json",
       "sha256": "5d324654aa95ad1d99706f87b655f06aa25332647086d8c56d1a429657660e04",
       "count": {
@@ -212,7 +212,7 @@
     {
       "name": "MetaCubeX/meta-rules-dat/tvb",
       "repo": "MetaCubeX/meta-rules-dat",
-      "commit": "a21da30d247e3a23b4193191da62e5e444a5dcda",
+      "commit": "5864ccbd4a7eb90c25f6fe6207348b922a9e07eb",
       "file": "geo/geosite/tvb.json",
       "sha256": "da7d25f92d17cc089697f629fa34076d789cd7ca06c9cc44d5ba9185ad57bf24",
       "count": {
@@ -225,7 +225,7 @@
     {
       "name": "MetaCubeX/meta-rules-dat/viu",
       "repo": "MetaCubeX/meta-rules-dat",
-      "commit": "a21da30d247e3a23b4193191da62e5e444a5dcda",
+      "commit": "5864ccbd4a7eb90c25f6fe6207348b922a9e07eb",
       "file": "geo/geosite/viu.json",
       "sha256": "e8897f78c9dc66037ae135496f5efd4665016deaddbe977b3ebd1539fc6bc610",
       "count": {
@@ -238,7 +238,7 @@
     {
       "name": "MetaCubeX/meta-rules-dat/youtube",
       "repo": "MetaCubeX/meta-rules-dat",
-      "commit": "a21da30d247e3a23b4193191da62e5e444a5dcda",
+      "commit": "5864ccbd4a7eb90c25f6fe6207348b922a9e07eb",
       "file": "geo/geosite/youtube.json",
       "sha256": "d184b8c982701daabd1a9256fba5eb06abca9613373e23fba98419c9ed776fa3",
       "count": {
@@ -251,7 +251,7 @@
     {
       "name": "DustinWin/ruleset_geodata/appletv",
       "repo": "DustinWin/ruleset_geodata",
-      "commit": "99ae1a669da67f2b7670a051c9d54ec2925b2363",
+      "commit": "bb4684a3b587b69f5b0c46b80323f4c2fd730609",
       "file": "appletv.json",
       "sha256": "ba76618ece16311660c7a333f4e4cecb039c82f4327c207e2e2e503369144554",
       "count": {
@@ -264,12 +264,12 @@
     {
       "name": "DustinWin/ruleset_geodata/bilibili",
       "repo": "DustinWin/ruleset_geodata",
-      "commit": "99ae1a669da67f2b7670a051c9d54ec2925b2363",
+      "commit": "bb4684a3b587b69f5b0c46b80323f4c2fd730609",
       "file": "bilibili.json",
-      "sha256": "50b7f3a9a4e66f83e4157c94e5b063631b637135e395f3cc54f835919d2ee422",
+      "sha256": "554e3dc76ebbd7d3f2be0b6643c63d7f5a083f11f1f7d1efdf1adcaa98e69ccb",
       "count": {
-        "domain": 53,
-        "domain_suffix": 67,
+        "domain": 1,
+        "domain_suffix": 52,
         "domain_keyword": 0,
         "domain_regex": 0
       }
@@ -277,12 +277,12 @@
     {
       "name": "DustinWin/ruleset_geodata/disney",
       "repo": "DustinWin/ruleset_geodata",
-      "commit": "99ae1a669da67f2b7670a051c9d54ec2925b2363",
+      "commit": "bb4684a3b587b69f5b0c46b80323f4c2fd730609",
       "file": "disney.json",
-      "sha256": "258850416d1f09ba6dcd7bc00a6a3c913f57a98ecd92e749edd3ae7086cec5b0",
+      "sha256": "cd53c708300a9ecc5264f2be4be969ab988cc77bffcb8aba263e13c45a129d99",
       "count": {
-        "domain": 0,
-        "domain_suffix": 234,
+        "domain": 5,
+        "domain_suffix": 218,
         "domain_keyword": 0,
         "domain_regex": 0
       }
@@ -290,12 +290,12 @@
     {
       "name": "DustinWin/ruleset_geodata/max",
       "repo": "DustinWin/ruleset_geodata",
-      "commit": "99ae1a669da67f2b7670a051c9d54ec2925b2363",
+      "commit": "bb4684a3b587b69f5b0c46b80323f4c2fd730609",
       "file": "max.json",
-      "sha256": "b0f75028acb642dc25eccbaed48cd823f258d208a4b6a9091263f49b9f843cf3",
+      "sha256": "f98d0d4721a7f74f26c3d3821fdfd4148b5db0885904ca2348564c6df1aa1ea9",
       "count": {
         "domain": 0,
-        "domain_suffix": 89,
+        "domain_suffix": 65,
         "domain_keyword": 0,
         "domain_regex": 0
       }
@@ -303,76 +303,76 @@
     {
       "name": "DustinWin/ruleset_geodata/netflix",
       "repo": "DustinWin/ruleset_geodata",
-      "commit": "99ae1a669da67f2b7670a051c9d54ec2925b2363",
+      "commit": "bb4684a3b587b69f5b0c46b80323f4c2fd730609",
       "file": "netflix.json",
-      "sha256": "aac5fde4921c1de70a26123d969e815de77150c0f436874edecfceba468b8972",
+      "sha256": "eea01826d465d500798ba74a22e61b85600176ff01ee7cdc52283c1a996341f9",
       "count": {
-        "domain": 2,
-        "domain_suffix": 30,
-        "domain_keyword": 4,
+        "domain": 0,
+        "domain_suffix": 24,
+        "domain_keyword": 0,
         "domain_regex": 0
       }
     },
     {
       "name": "DustinWin/ruleset_geodata/primevideo",
       "repo": "DustinWin/ruleset_geodata",
-      "commit": "99ae1a669da67f2b7670a051c9d54ec2925b2363",
+      "commit": "bb4684a3b587b69f5b0c46b80323f4c2fd730609",
       "file": "primevideo.json",
-      "sha256": "f9a8255b40981f4b74acff2eefd99c62d99fba3dc11e1d0fb75b3ae051a66fb2",
+      "sha256": "7a5f461fb3442b98f88fe446952ec60df5690cae5accc77bd24ed0e86b97da99",
       "count": {
-        "domain": 14,
-        "domain_suffix": 16,
-        "domain_keyword": 1,
+        "domain": 10,
+        "domain_suffix": 14,
+        "domain_keyword": 0,
         "domain_regex": 0
       }
     },
     {
       "name": "DustinWin/ruleset_geodata/spotify",
       "repo": "DustinWin/ruleset_geodata",
-      "commit": "99ae1a669da67f2b7670a051c9d54ec2925b2363",
+      "commit": "bb4684a3b587b69f5b0c46b80323f4c2fd730609",
       "file": "spotify.json",
-      "sha256": "8f8391bc023882009f38ce9a7a1e136329fd32749f14d0f105441bcaaf123518",
+      "sha256": "3a5e0d0434ad5c169ed687369dfda0e88dbc97ee4f1854f8df57f8e74a2761a8",
       "count": {
-        "domain": 5,
-        "domain_suffix": 24,
-        "domain_keyword": 1,
+        "domain": 7,
+        "domain_suffix": 18,
+        "domain_keyword": 0,
         "domain_regex": 0
       }
     },
     {
       "name": "DustinWin/ruleset_geodata/tiktok",
       "repo": "DustinWin/ruleset_geodata",
-      "commit": "99ae1a669da67f2b7670a051c9d54ec2925b2363",
+      "commit": "bb4684a3b587b69f5b0c46b80323f4c2fd730609",
       "file": "tiktok.json",
-      "sha256": "a962dff98f7e69418bb221dfed280bf472830c5be73c48774d65df4a252b3db1",
+      "sha256": "e948953ae6ae94e287b8367e6207d648cfaad672a5f12a87fba501bb3aa30170",
       "count": {
-        "domain": 8,
-        "domain_suffix": 50,
-        "domain_keyword": 2,
+        "domain": 6,
+        "domain_suffix": 33,
+        "domain_keyword": 0,
         "domain_regex": 0
       }
     },
     {
       "name": "DustinWin/ruleset_geodata/youtube",
       "repo": "DustinWin/ruleset_geodata",
-      "commit": "99ae1a669da67f2b7670a051c9d54ec2925b2363",
+      "commit": "bb4684a3b587b69f5b0c46b80323f4c2fd730609",
       "file": "youtube.json",
-      "sha256": "7613438099552d4e1a844f6108a4628b4049f22cf0fdd6449c9d020583c268dc",
+      "sha256": "03cf95c26c0be177c5edb74a72af90a862788b14efdf0a6a8f1858bd3b8fd7eb",
       "count": {
         "domain": 1,
-        "domain_suffix": 179,
-        "domain_keyword": 1,
+        "domain_suffix": 176,
+        "domain_keyword": 0,
         "domain_regex": 0
       }
     }
   ],
   "output": {
-    "sha256": "e4d4bd6ed9f11a8389f44d08a1a6cdc6288ccb19158fcf125ac4281410402076",
-    "total": 1191,
+    "sha256": "20e6338ea10a37e04d157df2c2ad594bac3821bf7762c7e6e121d6b63e817e40",
+    "total": 1044,
     "count": {
-      "domain": 229,
-      "domain_suffix": 947,
-      "domain_keyword": 9,
+      "domain": 168,
+      "domain_suffix": 870,
+      "domain_keyword": 0,
       "domain_regex": 6
     }
   }
